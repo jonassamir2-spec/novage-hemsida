@@ -1,0 +1,36 @@
+{
+  "document": [
+    "https://activetheory.net/",
+    "https://activetheory.net/unsupported.html",
+    "https://activetheory.net/unsupported"
+  ],
+  "script": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J7TMDT4F8N",
+    "https://activetheory.net/assets/js/app.1780406240914.js",
+    "https://activetheory.net/assets/js/hydra/hydra-thread.js",
+    "https://activetheory.net/assets/js/hydra/hydra-thread.js",
+    "https://activetheory.net/assets/js/hydra/hydra-thread.js",
+    "https://activetheory.net/assets/js/hydra/hydra-thread.js",
+    "https://activetheory.net/assets/js/hydra/hydra-thread.js",
+    "https://activetheory.net/assets/js/hydra/hydra-thread.js",
+    "https://activetheory.net/assets/js/hydra/hydra-thread.js",
+    "https://activetheory.net/assets/js/hydra/hydra-thread.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-J7TMDT4F8N"
+  ],
+  "fetch": [
+    "https://region1.google-analytics.com/g/collect?v=2&tid=G-J7TMDT4F8N&gtm=45je6711v9175388020za200zd9175388020&_p=1783395907044&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&are=1&cid=1425468378.1783395908&frm=0&pscdl=noapi&rcb=19&sr=1440x900&uaa=arm&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=26.5.1&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783395907&sct=1&seg=0&dl=https%3A%2F%2Factivetheory.net%2F&dt=Active%20Theory%20%C2%B7%20Creative%20Digital%20Experiences&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=917",
+    "https://activetheory.net/assets/data/uil.1780406240914.json",
+    "https://us-central1-at-services.cloudfunctions.net/geo",
+    "https://storage.googleapis.com/activetheory-v6.appspot.com/cms/metadata-dev.json?v=CMS_DATA_1783395907678",
+    "https://region1.google-analytics.com/g/collect?v=2&tid=G-J7TMDT4F8N&gtm=45je6711v9175388020za200zd9175388020&_p=1783395907044&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AEAAAAQ&ae=a&are=1&cid=1425468378.1783395908&frm=0&pscdl=noapi&rcb=19&sr=1440x900&uaa=arm&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=26.5.1&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938468~119027224~119576881~119576885~119576891~119576895&sid=1783395907&sct=1&seg=0&dl=https%3A%2F%2Factivetheory.net%2F&dt=Active%20Theory%20%C2%B7%20Creative%20Digital%20Experiences&en=scroll&epn.percent_scrolled=90&_et=12&tfd=1043",
+    "https://storage.googleapis.com/activetheory-v6.appspot.com/cms/contact-dev.json?v=CMS_DATA_1783395907796",
+    "https://region1.google-analytics.com/g/collect?v=2&tid=G-J7TMDT4F8N&gtm=45je6711v9175388020za200zd9175388020&_p=1783395907802&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AAAAAAQ&are=1&cid=1425468378.1783395908&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x900&uaa=arm&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=26.5.1&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118826210~119027224~119576881~119576885~119576891~119576895&sid=1783395907&sct=1&seg=1&dl=https%3A%2F%2Factivetheory.net%2Funsupported&dr=https%3A%2F%2Factivetheory.net%2F&dt=Not%20Supported&en=page_view&_ee=1&tfd=141",
+    "https://region1.google-analytics.com/g/collect?v=2&tid=G-J7TMDT4F8N&gtm=45je6711v9175388020za200zd9175388020&_p=1783395907802&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AEAAAAQ&ae=a&are=1&cid=1425468378.1783395908&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x900&uaa=arm&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=macOS&uapv=26.5.1&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938469~118826210~119027224~119576881~119576885~119576891~119576895&sid=1783395907&sct=1&seg=1&dl=https%3A%2F%2Factivetheory.net%2Funsupported&dr=https%3A%2F%2Factivetheory.net%2F&dt=Not%20Supported&en=scroll&epn.percent_scrolled=90&tfd=5142"
+  ],
+  "image": [
+    "https://activetheory.net/assets/images/unsupported-bg.jpg"
+  ],
+  "font": [
+    "https://activetheory.net/assets/fonts/NBArchitektStd-Regular-export/NBArchitektStd-Regular.woff2"
+  ]
+}

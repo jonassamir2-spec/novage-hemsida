@@ -1,0 +1,26 @@
+{
+  "title": "Not Supported",
+  "canvasCount": 0,
+  "canvases": [],
+  "divCount": 0,
+  "imgCount": 0,
+  "videoCount": 0,
+  "svgCount": 0,
+  "bodyClasses": "",
+  "fonts": [
+    "nbarchitekt, Helvetica, Arial, sans-serif"
+  ],
+  "bodyBg": "rgb(0, 0, 0)",
+  "visibleText": [
+    {
+      "tag": "H1",
+      "cls": "fade-in",
+      "text": "Your browser is not supported"
+    }
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J7TMDT4F8N"
+  ],
+  "stylesheets": [],
+  "favicons": []
+}

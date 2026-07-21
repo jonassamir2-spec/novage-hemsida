@@ -1,0 +1,1406 @@
+[
+  {
+    "f": "hexgrid/hexagon.bin",
+    "b": 617
+  },
+  {
+    "f": "hexgrid/hexagon.json",
+    "b": 12997
+  },
+  {
+    "f": "hexgrid/hexagon_bottomhalf.bin",
+    "b": 541
+  },
+  {
+    "f": "hexgrid/hexagon_bottomhalf.json",
+    "b": 10080
+  },
+  {
+    "f": "hexgrid/hexagon_full.bin",
+    "b": 623
+  },
+  {
+    "f": "hexgrid/hexagon_full.json",
+    "b": 13125
+  },
+  {
+    "f": "hexgrid/hexagon_gem.bin",
+    "b": 501
+  },
+  {
+    "f": "hexgrid/hexagon_gem.json",
+    "b": 10116
+  },
+  {
+    "f": "hexgrid/hexagon_lefthalf.bin",
+    "b": 514
+  },
+  {
+    "f": "hexgrid/hexagon_lefthalf.json",
+    "b": 8106
+  },
+  {
+    "f": "hexgrid/hexagon_nobevel_hard.bin",
+    "b": 409
+  },
+  {
+    "f": "hexgrid/hexagon_nobevel_hard.json",
+    "b": 5472
+  },
+  {
+    "f": "hexgrid/hexagon_nobevel_med.bin",
+    "b": 409
+  },
+  {
+    "f": "hexgrid/hexagon_nobevel_med.json",
+    "b": 5671
+  },
+  {
+    "f": "hexgrid/hexagon_nobevel_soft.bin",
+    "b": 415
+  },
+  {
+    "f": "hexgrid/hexagon_nobevel_soft.json",
+    "b": 6643
+  },
+  {
+    "f": "hexgrid/hexagon_righthalf.bin",
+    "b": 536
+  },
+  {
+    "f": "hexgrid/hexagon_righthalf.json",
+    "b": 8118
+  },
+  {
+    "f": "hexgrid/hexagon_tophalf.bin",
+    "b": 590
+  },
+  {
+    "f": "hexgrid/hexagon_tophalf.json",
+    "b": 10028
+  },
+  {
+    "f": "home/jellyfish.bin",
+    "b": 24517
+  },
+  {
+    "f": "home/jellyfish.json",
+    "b": 1774016
+  },
+  {
+    "f": "home/logo.json",
+    "b": 147442
+  },
+  {
+    "f": "jellyfish/bulb3.json",
+    "b": 7081
+  },
+  {
+    "f": "logo/AT_logo.bin",
+    "b": 15200
+  },
+  {
+    "f": "logo/AT_logo.json",
+    "b": 1669699
+  },
+  {
+    "f": "logo/AT_logo2.bin",
+    "b": 11676
+  },
+  {
+    "f": "logo_animation/A_logo_base.bin",
+    "b": 7579
+  },
+  {
+    "f": "logo_animation/A_logo_base.json",
+    "b": 576458
+  },
+  {
+    "f": "logo_animation/A_logoanimation_N.json",
+    "b": 3860753
+  },
+  {
+    "f": "logo_animation/A_logoanimation_P.json",
+    "b": 3874374
+  },
+  {
+    "f": "logo_animation/A_logorest.json",
+    "b": 181383
+  },
+  {
+    "f": "logo_animation/ring_logo_base.bin",
+    "b": 6504
+  },
+  {
+    "f": "logo_animation/ring_logo_base.json",
+    "b": 533092
+  },
+  {
+    "f": "logo_animation/ring_logoanimation_N.json",
+    "b": 2851800
+  },
+  {
+    "f": "logo_animation/ring_logoanimation_P.json",
+    "b": 2822277
+  },
+  {
+    "f": "logo_animation/ring_logorest.json",
+    "b": 131395
+  },
+  {
+    "f": "panels/2x1.bin",
+    "b": 500
+  },
+  {
+    "f": "panels/2x1.json",
+    "b": 10344
+  },
+  {
+    "f": "panels/2x2.bin",
+    "b": 470
+  },
+  {
+    "f": "panels/2x2.json",
+    "b": 10529
+  },
+  {
+    "f": "panels/2x3.bin",
+    "b": 484
+  },
+  {
+    "f": "panels/2x3.json",
+    "b": 10517
+  },
+  {
+    "f": "panels/2x4.bin",
+    "b": 481
+  },
+  {
+    "f": "panels/2x4.json",
+    "b": 10290
+  },
+  {
+    "f": "panels/3x1.bin",
+    "b": 493
+  },
+  {
+    "f": "panels/3x1.json",
+    "b": 10319
+  },
+  {
+    "f": "panels/3x4.bin",
+    "b": 481
+  },
+  {
+    "f": "panels/3x4.json",
+    "b": 10632
+  },
+  {
+    "f": "panels/5x2.bin",
+    "b": 485
+  },
+  {
+    "f": "panels/5x2.json",
+    "b": 10587
+  },
+  {
+    "f": "panels/5x3.bin",
+    "b": 485
+  },
+  {
+    "f": "panels/5x3.json",
+    "b": 10325
+  },
+  {
+    "f": "particles/at_logo.bin",
+    "b": 2609
+  },
+  {
+    "f": "particles/flower_spine-1024.bin",
+    "b": 7319229
+  },
+  {
+    "f": "particles/flower_spine-128.bin",
+    "b": 133260
+  },
+  {
+    "f": "particles/flower_spine-256.bin",
+    "b": 488380
+  },
+  {
+    "f": "particles/flower_spine-512.bin",
+    "b": 1873490
+  },
+  {
+    "f": "particles/forest-1024.bin",
+    "b": 3083106
+  },
+  {
+    "f": "particles/forest-128.bin",
+    "b": 117132
+  },
+  {
+    "f": "particles/forest-256.bin",
+    "b": 401817
+  },
+  {
+    "f": "particles/forest-512.bin",
+    "b": 876944
+  },
+  {
+    "f": "particles/tree-128.bin",
+    "b": 820400
+  },
+  {
+    "f": "particles/tree-256.bin",
+    "b": 1572720
+  },
+  {
+    "f": "room/bush.bin",
+    "b": 32724
+  },
+  {
+    "f": "room/bush.json",
+    "b": 1008539
+  },
+  {
+    "f": "room/bush_instances.bin",
+    "b": 1038
+  },
+  {
+    "f": "room/bush_instances.json",
+    "b": 4405
+  },
+  {
+    "f": "room/caustic_plane.bin",
+    "b": 288
+  },
+  {
+    "f": "room/caustic_plane.json",
+    "b": 733
+  },
+  {
+    "f": "room/floor.bin",
+    "b": 353
+  },
+  {
+    "f": "room/floor.json",
+    "b": 571
+  },
+  {
+    "f": "room/glass.bin",
+    "b": 1214
+  },
+  {
+    "f": "room/glass.json",
+    "b": 69091
+  },
+  {
+    "f": "room/land.bin",
+    "b": 11931
+  },
+  {
+    "f": "room/land.json",
+    "b": 858677
+  },
+  {
+    "f": "room/light.bin",
+    "b": 343
+  },
+  {
+    "f": "room/light.json",
+    "b": 2438
+  },
+  {
+    "f": "room/prop.bin",
+    "b": 1584
+  },
+  {
+    "f": "room/prop.json",
+    "b": 113864
+  },
+  {
+    "f": "room/walls.bin",
+    "b": 437
+  },
+  {
+    "f": "room/walls.json",
+    "b": 2827
+  },
+  {
+    "f": "spine/spine.bin",
+    "b": 15117
+  },
+  {
+    "f": "spine/spine.json",
+    "b": 1446457
+  },
+  {
+    "f": "tree_room/cables.bin",
+    "b": 87527
+  },
+  {
+    "f": "tree_room/cables.json",
+    "b": 5747844
+  },
+  {
+    "f": "tree_room/mask.bin",
+    "b": 1663
+  },
+  {
+    "f": "tree_room/mask.json",
+    "b": 76236
+  },
+  {
+    "f": "tree_room/pillars.bin",
+    "b": 3278
+  },
+  {
+    "f": "tree_room/pillars.json",
+    "b": 177901
+  },
+  {
+    "f": "tree_room/rock_L.bin",
+    "b": 5004
+  },
+  {
+    "f": "tree_room/rock_L.json",
+    "b": 277142
+  },
+  {
+    "f": "tree_room/rock_R.bin",
+    "b": 12253
+  },
+  {
+    "f": "tree_room/rock_R.json",
+    "b": 950266
+  },
+  {
+    "f": "tree_room/rocky_soil.bin",
+    "b": 68637
+  },
+  {
+    "f": "tree_room/rocky_soil.json",
+    "b": 6397432
+  },
+  {
+    "f": "tree_room/sand.bin",
+    "b": 6714
+  },
+  {
+    "f": "tree_room/sand.json",
+    "b": 531248
+  },
+  {
+    "f": "tree_room/structure.bin",
+    "b": 145133
+  },
+  {
+    "f": "tree_room/structure.json",
+    "b": 13120879
+  },
+  {
+    "f": "tree_room/tree.bin",
+    "b": 555893
+  },
+  {
+    "f": "tree_room/tree.json",
+    "b": 33329808
+  },
+  {
+    "f": "tree_room/treePCv3-128.bin",
+    "b": 83020
+  },
+  {
+    "f": "tree_room/treePCv3-128.json",
+    "b": 1226047
+  },
+  {
+    "f": "tree_room/treePCv3-256.bin",
+    "b": 309738
+  },
+  {
+    "f": "tree_room/treePCv3-256.json",
+    "b": 4900620
+  },
+  {
+    "f": "tree_room/tree_leaves.bin",
+    "b": 119158
+  },
+  {
+    "f": "tree_room/tree_leaves.json",
+    "b": 3188740
+  },
+  {
+    "f": "tree_room/tree_trunk.bin",
+    "b": 240352
+  },
+  {
+    "f": "tree_room/tree_trunk.json",
+    "b": 20659103
+  },
+  {
+    "f": "tree_room/walls.bin",
+    "b": 7394
+  },
+  {
+    "f": "tree_room/walls.json",
+    "b": 634977
+  },
+  {
+    "f": "tree_room/water.bin",
+    "b": 279
+  },
+  {
+    "f": "tree_room/water.json",
+    "b": 490
+  },
+  {
+    "f": "work/chainlink.bin",
+    "b": 5774
+  },
+  {
+    "f": "work/chainlink.json",
+    "b": 472723
+  },
+  {
+    "f": "work/cube.bin",
+    "b": 2067
+  },
+  {
+    "f": "work/cube.json",
+    "b": 130520
+  },
+  {
+    "f": "work/spline_animation_test_v04-SPLINES.json",
+    "b": 223521
+  },
+  {
+    "f": "work/splines_anim4-SPLINES.json",
+    "b": 41076
+  },
+  {
+    "f": "work/splines_anim5-SPLINES.json",
+    "b": 41052
+  },
+  {
+    "f": "work/swirlSplines-SPLINES.json",
+    "b": 54038
+  },
+  {
+    "f": "work/swirl_12-SPLINES.json",
+    "b": 510918
+  },
+  {
+    "f": "_lighting/arealights.json",
+    "b": 307348
+  },
+  {
+    "f": "_lightvolume/light-mask.jpg",
+    "b": 5236
+  },
+  {
+    "f": "_lightvolume/light.jpg",
+    "b": 17350
+  },
+  {
+    "f": "_scenelayout/black.jpg",
+    "b": 1129
+  },
+  {
+    "f": "_scenelayout/empty_mro.jpg",
+    "b": 1110
+  },
+  {
+    "f": "_scenelayout/empty_mro.ktx2",
+    "b": 492
+  },
+  {
+    "f": "_scenelayout/empty_normal.ktx2",
+    "b": 493
+  },
+  {
+    "f": "_scenelayout/empty_normal.png",
+    "b": 95
+  },
+  {
+    "f": "_scenelayout/invert.cube",
+    "b": 288
+  },
+  {
+    "f": "_scenelayout/mask.jpg",
+    "b": 1129
+  },
+  {
+    "f": "_scenelayout/uv.jpg",
+    "b": 17100
+  },
+  {
+    "f": "_temp/Star 2.png",
+    "b": 442
+  },
+  {
+    "f": "_temp/arrow.png",
+    "b": 697
+  },
+  {
+    "f": "_temp/contact.jpg",
+    "b": 639238
+  },
+  {
+    "f": "_temp/globe.png",
+    "b": 293996
+  },
+  {
+    "f": "_temp/star.png",
+    "b": 790
+  },
+  {
+    "f": "lab.jpg",
+    "b": 179503
+  },
+  {
+    "f": "particle/matcap3.ktx2",
+    "b": 1951
+  },
+  {
+    "f": "particle/matcap3.png",
+    "b": 6734
+  },
+  {
+    "f": "pbr/alien_cracked_2_basecolor.ktx2",
+    "b": 55172
+  },
+  {
+    "f": "pbr/alien_cracked_2_basecolor.png",
+    "b": 239528
+  },
+  {
+    "f": "pbr/alien_cracked_2_mro.png",
+    "b": 223502
+  },
+  {
+    "f": "pbr/alien_cracked_2_normal.png",
+    "b": 251872
+  },
+  {
+    "f": "pbr/black.png",
+    "b": 82
+  },
+  {
+    "f": "pbr/cargo_mro.png",
+    "b": 142067
+  },
+  {
+    "f": "pbr/cargo_normal.png",
+    "b": 137308
+  },
+  {
+    "f": "pbr/cliffs_BaseColor.png",
+    "b": 232168
+  },
+  {
+    "f": "pbr/cliffs_MRO.ktx2",
+    "b": 40978
+  },
+  {
+    "f": "pbr/cliffs_MRO.png",
+    "b": 186154
+  },
+  {
+    "f": "pbr/cliffs_Normal.png",
+    "b": 208758
+  },
+  {
+    "f": "pbr/clovers_BaseColor.png",
+    "b": 249856
+  },
+  {
+    "f": "pbr/clovers_MRO.png",
+    "b": 202798
+  },
+  {
+    "f": "pbr/clovers_Normal.png",
+    "b": 258195
+  },
+  {
+    "f": "pbr/corsica_beach-diffuse-RGBM.png",
+    "b": 90672
+  },
+  {
+    "f": "pbr/corsica_beach-specular-RGBM.png",
+    "b": 732570
+  },
+  {
+    "f": "pbr/cracked_ice_basecolor.ktx2",
+    "b": 51750
+  },
+  {
+    "f": "pbr/cracked_ice_basecolor.png",
+    "b": 223486
+  },
+  {
+    "f": "pbr/cracked_ice_mro.png",
+    "b": 177606
+  },
+  {
+    "f": "pbr/cracked_ice_normal.png",
+    "b": 175958
+  },
+  {
+    "f": "pbr/damaged_road_basecolor.png",
+    "b": 203669
+  },
+  {
+    "f": "pbr/damaged_road_mro.ktx2",
+    "b": 51105
+  },
+  {
+    "f": "pbr/damaged_road_mro.png",
+    "b": 233703
+  },
+  {
+    "f": "pbr/damaged_road_normal.ktx2",
+    "b": 44387
+  },
+  {
+    "f": "pbr/damaged_road_normal.png",
+    "b": 2082201
+  },
+  {
+    "f": "pbr/damaged_road_roughness.jpg",
+    "b": 76284
+  },
+  {
+    "f": "pbr/desert_bedrock_basecolor.png",
+    "b": 238535
+  },
+  {
+    "f": "pbr/desert_bedrock_mro.png",
+    "b": 232044
+  },
+  {
+    "f": "pbr/desert_bedrock_normal.png",
+    "b": 229622
+  },
+  {
+    "f": "pbr/dune_BaseColor.png",
+    "b": 240977
+  },
+  {
+    "f": "pbr/dune_MRO.png",
+    "b": 179187
+  },
+  {
+    "f": "pbr/dune_Normal.png",
+    "b": 218905
+  },
+  {
+    "f": "pbr/gold_leaf_basecolor.png",
+    "b": 183040
+  },
+  {
+    "f": "pbr/gold_leaf_mro.png",
+    "b": 8012
+  },
+  {
+    "f": "pbr/gold_leaf_normal.png",
+    "b": 424192
+  },
+  {
+    "f": "pbr/gold_leaf_normal.png.out",
+    "b": 0
+  },
+  {
+    "f": "pbr/gold_ore_basecolor.png",
+    "b": 643561
+  },
+  {
+    "f": "pbr/gold_ore_mro.png",
+    "b": 544875
+  },
+  {
+    "f": "pbr/gold_ore_normal.png",
+    "b": 654667
+  },
+  {
+    "f": "pbr/grey.png",
+    "b": 70
+  },
+  {
+    "f": "pbr/heatshield_BaseColor.png",
+    "b": 422118
+  },
+  {
+    "f": "pbr/heatshield_MRO.png",
+    "b": 256069
+  },
+  {
+    "f": "pbr/heatshield_Normal.png",
+    "b": 205978
+  },
+  {
+    "f": "pbr/jungle_soil_basecolor.png",
+    "b": 482615
+  },
+  {
+    "f": "pbr/jungle_soil_mro.png",
+    "b": 567617
+  },
+  {
+    "f": "pbr/jungle_soil_normal.ktx2",
+    "b": 54644
+  },
+  {
+    "f": "pbr/jungle_soil_normal.png",
+    "b": 571380
+  },
+  {
+    "f": "pbr/lut.png",
+    "b": 16623
+  },
+  {
+    "f": "pbr/maple_parquet_basecolor.png",
+    "b": 455585
+  },
+  {
+    "f": "pbr/maple_parquet_mro.png",
+    "b": 342840
+  },
+  {
+    "f": "pbr/maple_parquet_normal.png",
+    "b": 307514
+  },
+  {
+    "f": "pbr/mud_basecolor.png",
+    "b": 456327
+  },
+  {
+    "f": "pbr/mud_mro.png",
+    "b": 304742
+  },
+  {
+    "f": "pbr/mud_normal.png",
+    "b": 625607
+  },
+  {
+    "f": "pbr/paddedfabric_BaseColor.png",
+    "b": 227230
+  },
+  {
+    "f": "pbr/paddedfabric_MRO.png",
+    "b": 234588
+  },
+  {
+    "f": "pbr/paddedfabric_Normal.png",
+    "b": 375760
+  },
+  {
+    "f": "pbr/spacepanel_BaseColor.png",
+    "b": 414971
+  },
+  {
+    "f": "pbr/spacepanel_MRO.png",
+    "b": 374776
+  },
+  {
+    "f": "pbr/spacepanel_Normal.png",
+    "b": 188130
+  },
+  {
+    "f": "pbr/spacetiles_BaseColor.png",
+    "b": 386128
+  },
+  {
+    "f": "pbr/spacetiles_MRO.png",
+    "b": 293440
+  },
+  {
+    "f": "pbr/spacetiles_Normal.png",
+    "b": 239662
+  },
+  {
+    "f": "pbr/stylized_grass_BaseColor.png",
+    "b": 372121
+  },
+  {
+    "f": "pbr/stylized_grass_MRO.png",
+    "b": 159043
+  },
+  {
+    "f": "pbr/stylized_grass_Normal.png",
+    "b": 297734
+  },
+  {
+    "f": "pbr/teracotta_basecolor.png",
+    "b": 415564
+  },
+  {
+    "f": "pbr/teracotta_mro.png",
+    "b": 351049
+  },
+  {
+    "f": "pbr/teracotta_normal.png",
+    "b": 406126
+  },
+  {
+    "f": "pbr/tomoco_2-diffuse-sRGB.png",
+    "b": 1996
+  },
+  {
+    "f": "pbr/tomoco_2-specular-sRGB.png",
+    "b": 67278
+  },
+  {
+    "f": "pbr/tomoco_studio-diffuse-RGBM.png",
+    "b": 3613
+  },
+  {
+    "f": "pbr/tomoco_studio-specular-RGBM.png",
+    "b": 93991
+  },
+  {
+    "f": "pbr/wet_paint_basecolor.png",
+    "b": 90754
+  },
+  {
+    "f": "pbr/wet_paint_mro.png",
+    "b": 174228
+  },
+  {
+    "f": "pbr/wet_paint_normal.png",
+    "b": 366403
+  },
+  {
+    "f": "pbr/wood_parquet_basecolor.png",
+    "b": 601896
+  },
+  {
+    "f": "pbr/wood_parquet_mro.png",
+    "b": 200927
+  },
+  {
+    "f": "pbr/wood_parquet_normal.png",
+    "b": 324009
+  },
+  {
+    "f": "pbr/woodplanks_basecolor.png",
+    "b": 336445
+  },
+  {
+    "f": "pbr/woodplanks_mro.png",
+    "b": 351315
+  },
+  {
+    "f": "pbr/woodplanks_normal.ktx2",
+    "b": 39899
+  },
+  {
+    "f": "pbr/woodplanks_normal.png",
+    "b": 316381
+  },
+  {
+    "f": "room/1234.ktx2",
+    "b": 77280
+  },
+  {
+    "f": "room/1234.png",
+    "b": 585845
+  },
+  {
+    "f": "room/Landscape_default_Basecolor.jpg",
+    "b": 525754
+  },
+  {
+    "f": "room/Landscape_default_Basecolor.ktx2",
+    "b": 168665
+  },
+  {
+    "f": "room/Landscape_default_MRO.jpg",
+    "b": 254829
+  },
+  {
+    "f": "room/Landscape_default_MRO.ktx2",
+    "b": 150616
+  },
+  {
+    "f": "room/Landscape_default_Normal.jpg",
+    "b": 496544
+  },
+  {
+    "f": "room/Landscape_default_Normal.ktx2",
+    "b": 169600
+  },
+  {
+    "f": "room/caustic.jpg",
+    "b": 114975
+  },
+  {
+    "f": "room/concrete-polished-normal.jpg",
+    "b": 14094
+  },
+  {
+    "f": "room/concrete-polished-normal.ktx2",
+    "b": 3861
+  },
+  {
+    "f": "room/concrete_light_mro.jpg",
+    "b": 147650
+  },
+  {
+    "f": "room/concrete_light_mro.ktx2",
+    "b": 30851
+  },
+  {
+    "f": "room/damaged_road_normal.jpg",
+    "b": 219612
+  },
+  {
+    "f": "room/floor-lightbounce.jpg",
+    "b": 11996
+  },
+  {
+    "f": "room/floor-lightbounce.ktx2",
+    "b": 13045
+  },
+  {
+    "f": "room/floor_DefaultMaterial_MRO.png",
+    "b": 16903
+  },
+  {
+    "f": "room/floor_DefaultMaterial_Normal.png",
+    "b": 1671655
+  },
+  {
+    "f": "room/floor_diffuse.jpg",
+    "b": 189007
+  },
+  {
+    "f": "room/floor_lightmap.jpg",
+    "b": 149858
+  },
+  {
+    "f": "room/floor_lightmap_bw.jpg",
+    "b": 241016
+  },
+  {
+    "f": "room/floor_lightmap_bw2.jpg",
+    "b": 157668
+  },
+  {
+    "f": "room/land_lightmap_bw.jpg",
+    "b": 242943
+  },
+  {
+    "f": "room/landscape_lightmap.jpg",
+    "b": 64051
+  },
+  {
+    "f": "room/landscape_lightmap2.jpg",
+    "b": 225561
+  },
+  {
+    "f": "room/matcap-test.jpg",
+    "b": 51288
+  },
+  {
+    "f": "room/matcap-test.ktx2",
+    "b": 44610
+  },
+  {
+    "f": "room/matcap.jpg",
+    "b": 6517
+  },
+  {
+    "f": "room/pano-ATv6-1700435330543-diffuse-sRGB.ktx2",
+    "b": 1905
+  },
+  {
+    "f": "room/pano-ATv6-1700435330543-diffuse-sRGB.png",
+    "b": 6782
+  },
+  {
+    "f": "room/pano-ATv6-1700435330543-specular-sRGB.png",
+    "b": 77951
+  },
+  {
+    "f": "room/pano-ATv6-1700435330543.jpg",
+    "b": 37436
+  },
+  {
+    "f": "room/pano-ATv6-1700435330543.ktx2",
+    "b": 26680
+  },
+  {
+    "f": "room/prop_lightmap.jpg",
+    "b": 73853
+  },
+  {
+    "f": "room/prop_lightmap.ktx2",
+    "b": 32813
+  },
+  {
+    "f": "room/room_AO.jpg",
+    "b": 138730
+  },
+  {
+    "f": "room/room_combined.jpg",
+    "b": 241713
+  },
+  {
+    "f": "room/room_combined.ktx2",
+    "b": 157955
+  },
+  {
+    "f": "room/room_lightmap_bw.jpg",
+    "b": 258637
+  },
+  {
+    "f": "room/tomoco_studio-diffuse-sRGB.ktx2",
+    "b": 5328
+  },
+  {
+    "f": "room/tomoco_studio-diffuse-sRGB.png",
+    "b": 37012
+  },
+  {
+    "f": "room/tomoco_studio-specular-RGBM.ktx2",
+    "b": 99008
+  },
+  {
+    "f": "room/tomoco_studio-specular-RGBM.png",
+    "b": 811559
+  },
+  {
+    "f": "room/wall-bouncelight.jpg",
+    "b": 12054
+  },
+  {
+    "f": "room/wall-bouncelight.ktx2",
+    "b": 14297
+  },
+  {
+    "f": "room/walls_default_MRO.png",
+    "b": 3351861
+  },
+  {
+    "f": "room/walls_diffuse.jpg",
+    "b": 137675
+  },
+  {
+    "f": "room/walls_lightmap.jpg",
+    "b": 324921
+  },
+  {
+    "f": "tree_room/4141-normal.jpg",
+    "b": 170168
+  },
+  {
+    "f": "tree_room/4141-normal.ktx2",
+    "b": 62662
+  },
+  {
+    "f": "tree_room/CABLES___CyclesBake_COMBINED.jpg",
+    "b": 209206
+  },
+  {
+    "f": "tree_room/CABLES___CyclesBake_COMBINED.ktx2",
+    "b": 100626
+  },
+  {
+    "f": "tree_room/CABLES___PBR_AT_MRO.jpg",
+    "b": 78098
+  },
+  {
+    "f": "tree_room/CABLES___PBR_AT_MRO.ktx2",
+    "b": 28218
+  },
+  {
+    "f": "tree_room/CABLES___PBR_Normal.jpg",
+    "b": 465819
+  },
+  {
+    "f": "tree_room/CABLES___PBR_Normal.ktx2",
+    "b": 131543
+  },
+  {
+    "f": "tree_room/PILLARS___CyclesBake_COMBINED.jpg",
+    "b": 61535
+  },
+  {
+    "f": "tree_room/PILLARS___CyclesBake_COMBINED.ktx2",
+    "b": 48879
+  },
+  {
+    "f": "tree_room/PILLARS___PBR_AT_MRO.jpg",
+    "b": 178004
+  },
+  {
+    "f": "tree_room/PILLARS___PBR_AT_MRO.ktx2",
+    "b": 67994
+  },
+  {
+    "f": "tree_room/PILLARS___PBR_Normal.jpg",
+    "b": 257549
+  },
+  {
+    "f": "tree_room/PILLARS___PBR_Normal.ktx2",
+    "b": 79488
+  },
+  {
+    "f": "tree_room/ROCKY_SOIL___CyclesBake_COMBINED.jpg",
+    "b": 62986
+  },
+  {
+    "f": "tree_room/ROCKY_SOIL___CyclesBake_COMBINED.ktx2",
+    "b": 38157
+  },
+  {
+    "f": "tree_room/ROCKY_SOIL___PBR_AT_MRO.jpg",
+    "b": 216252
+  },
+  {
+    "f": "tree_room/ROCKY_SOIL___PBR_AT_MRO.ktx2",
+    "b": 62877
+  },
+  {
+    "f": "tree_room/ROCKY_SOIL___PBR_Normal.jpg",
+    "b": 1058996
+  },
+  {
+    "f": "tree_room/ROCKY_SOIL___PBR_Normal.ktx2",
+    "b": 174547
+  },
+  {
+    "f": "tree_room/ROCK_L___CyclesBake_COMBINED.jpg",
+    "b": 42346
+  },
+  {
+    "f": "tree_room/ROCK_L___CyclesBake_COMBINED.ktx2",
+    "b": 27408
+  },
+  {
+    "f": "tree_room/ROCK_L___PBR_AT_MRO.jpg",
+    "b": 135135
+  },
+  {
+    "f": "tree_room/ROCK_L___PBR_AT_MRO.ktx2",
+    "b": 48823
+  },
+  {
+    "f": "tree_room/ROCK_L___PBR_Normal.jpg",
+    "b": 613631
+  },
+  {
+    "f": "tree_room/ROCK_L___PBR_Normal.ktx2",
+    "b": 138030
+  },
+  {
+    "f": "tree_room/ROCK_R___CyclesBake_COMBINED.jpg",
+    "b": 85092
+  },
+  {
+    "f": "tree_room/ROCK_R___CyclesBake_COMBINED.ktx2",
+    "b": 50354
+  },
+  {
+    "f": "tree_room/ROCK_R___PBR_AT_MRO.jpg",
+    "b": 141576
+  },
+  {
+    "f": "tree_room/ROCK_R___PBR_AT_MRO.ktx2",
+    "b": 44004
+  },
+  {
+    "f": "tree_room/ROCK_R___PBR_Normal.jpg",
+    "b": 570241
+  },
+  {
+    "f": "tree_room/ROCK_R___PBR_Normal.ktx2",
+    "b": 162237
+  },
+  {
+    "f": "tree_room/SAND___CyclesBake_COMBINED.jpg",
+    "b": 68097
+  },
+  {
+    "f": "tree_room/SAND___CyclesBake_COMBINED.ktx2",
+    "b": 48609
+  },
+  {
+    "f": "tree_room/SAND___PBR_AT_MRO.jpg",
+    "b": 44115
+  },
+  {
+    "f": "tree_room/SAND___PBR_AT_MRO.ktx2",
+    "b": 19974
+  },
+  {
+    "f": "tree_room/SAND___PBR_Normal.jpg",
+    "b": 466738
+  },
+  {
+    "f": "tree_room/SAND___PBR_Normal.ktx2",
+    "b": 126734
+  },
+  {
+    "f": "tree_room/STRUCTURE___CyclesBake_COMBINED.jpg",
+    "b": 276219
+  },
+  {
+    "f": "tree_room/STRUCTURE___CyclesBake_COMBINED.ktx2",
+    "b": 128224
+  },
+  {
+    "f": "tree_room/STRUCTURE___PBR_AT_MRO.jpg",
+    "b": 370630
+  },
+  {
+    "f": "tree_room/STRUCTURE___PBR_AT_MRO.ktx2",
+    "b": 106212
+  },
+  {
+    "f": "tree_room/STRUCTURE___PBR_Normal.jpg",
+    "b": 95808
+  },
+  {
+    "f": "tree_room/STRUCTURE___PBR_Normal.ktx2",
+    "b": 45357
+  },
+  {
+    "f": "tree_room/TREE___CyclesBake_COMBINED.jpg",
+    "b": 13416
+  },
+  {
+    "f": "tree_room/TREE___PBR_Normal.jpg",
+    "b": 14144
+  },
+  {
+    "f": "tree_room/TREE_leaves___CyclesBake_COMBINED.jpg",
+    "b": 700192
+  },
+  {
+    "f": "tree_room/TREE_leaves___PBR_AT_MRO.jpg",
+    "b": 1020148
+  },
+  {
+    "f": "tree_room/TREE_leaves___PBR_Alpha.jpg",
+    "b": 785473
+  },
+  {
+    "f": "tree_room/TREE_trunk_branches___CyclesBake_COMBINED.jpg",
+    "b": 366174
+  },
+  {
+    "f": "tree_room/TREE_trunk_branches___PBR_AT_MRO.jpg",
+    "b": 1078760
+  },
+  {
+    "f": "tree_room/WALLS_CEILING___CyclesBake_COMBINED.jpg",
+    "b": 95813
+  },
+  {
+    "f": "tree_room/WALLS_CEILING___CyclesBake_COMBINED.ktx2",
+    "b": 57497
+  },
+  {
+    "f": "tree_room/WALLS_CEILING___PBR_AT_MRO.jpg",
+    "b": 20199
+  },
+  {
+    "f": "tree_room/WALLS_CEILING___PBR_AT_MRO.ktx2",
+    "b": 2578
+  },
+  {
+    "f": "tree_room/WALLS_CEILING___PBR_Normal.jpg",
+    "b": 84456
+  },
+  {
+    "f": "tree_room/WALLS_CEILING___PBR_Normal.ktx2",
+    "b": 32846
+  },
+  {
+    "f": "tree_room/blck.jpg",
+    "b": 1131
+  },
+  {
+    "f": "tree_room/matcap_tree_room.jpg",
+    "b": 90331
+  },
+  {
+    "f": "tree_room/matcap_tree_room.png",
+    "b": 465123
+  },
+  {
+    "f": "tree_room/waternormals.jpg",
+    "b": 26768
+  },
+  {
+    "f": "ui/arrow.png",
+    "b": 697
+  },
+  {
+    "f": "ui/at-labrds.jpg",
+    "b": 12913
+  },
+  {
+    "f": "ui/close.svg",
+    "b": 766
+  },
+  {
+    "f": "ui/fb.png",
+    "b": 330
+  },
+  {
+    "f": "ui/globe.png",
+    "b": 128953
+  },
+  {
+    "f": "ui/ig.png",
+    "b": 5024
+  },
+  {
+    "f": "ui/in.png",
+    "b": 2886
+  },
+  {
+    "f": "ui/star.png",
+    "b": 790
+  },
+  {
+    "f": "ui/tw.png",
+    "b": 4965
+  },
+  {
+    "f": "unsupported-bg.jpg",
+    "b": 196572
+  },
+  {
+    "f": "work/env1.jpg",
+    "b": 21655
+  },
+  {
+    "f": "work/env1.ktx2",
+    "b": 21416
+  },
+  {
+    "f": "work/ewnv0.jpg",
+    "b": 33874
+  },
+  {
+    "f": "work/frostednormal.jpg",
+    "b": 12487
+  },
+  {
+    "f": "work/frostednormal.png",
+    "b": 1268607
+  },
+  {
+    "f": "work/test.jpg",
+    "b": 48571
+  },
+  {
+    "f": "work/test.ktx2",
+    "b": 22568
+  }
+]
