@@ -78,6 +78,10 @@ const server = http.createServer((req, res) => {
     baseDir = path.join(MIRROR, host === 'backend' ? 'backend' : host);
   }
 
+  // everyone gets the lightweight reel (54KB still-frame) — full 18MB video never ships
+  if (lookupPath === '/assets/video/reel.mp4') {
+    lookupPath = '/assets/video/reel-novage.mp4';
+  }
   let file = resolveFile(baseDir, lookupPath);
   // SPA fallback: extensionless route (e.g. /work, /contact) -> index.html
   if (!file && baseDir === SITE && !path.extname(lookupPath)) {

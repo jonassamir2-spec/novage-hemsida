@@ -29,7 +29,7 @@
 	<meta name="msapplication-TileColor" content="#ffffff">
 	<meta name="theme-color" content="#000000">
     <style type="text/css">#Stage,body,html{margin:0;padding:0;width:100%;height:100%;overflow:hidden;-ms-content-zooming:none;-ms-touch-action:none;touch-action:none;background:#000}@font-face{font-family:"nbarchitekt";src:url(assets/fonts/NBArchitektStd-Regular-export/NBArchitektStd-Regular.woff2)format("woff2"),url(assets/fonts/NBArchitektStd-Regular-export/NBArchitektStd-Regular.woff)format("woff"),url(assets/fonts/NBArchitektStd-Regular-export/NBArchitektStd-Regular.otf)format("opentype");font-style:normal;font-weight:400}@font-face{font-family:"nbarchitekt";src:url(assets/fonts/NBArchitektStd-Regular-export/NBArchitektStd-Regular.woff2)format("woff2"),url(assets/fonts/NBArchitektStd-Regular-export/NBArchitektStd-Regular.woff)format("woff"),url(assets/fonts/NBArchitektStd-Regular-export/NBArchitektStd-Regular.otf)format("opentype");font-style:normal;font-weight:300}@font-face{font-family:"nbarchitekt";src:url(assets/fonts/NBArchitektStd-Bold-export/NBArchitektStd-Bold.woff2)format("woff2"),url(assets/fonts/NBArchitektStd-Bold-export/NBArchitektStd-Bold.woff)format("woff"),url(assets/fonts/NBArchitektStd-Bold-export/NBArchitektStd-Bold.otf)format("opentype");font-style:normal;font-weight:700}.ios,.ios #Stage,.ios body{overflow:visible}.ios,.mob{position:relative;height:100vh}.GLA11y{position:absolute;width:0;height:100%;clip:rect(0 0 0 0);overflow:hidden}:root{--baropacity:0.0}::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:0 0}::-webkit-scrollbar-thumb{background:rgba(255,255,255,var(--baropacity, 0.9));border-radius:10px}#Stage,#Stage *{user-select:none;-moz-user-select:none;-webkit-user-select:none;-o-user-select:none;-ms-user-select:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:none}#Stage *,#Stage ::after,#Stage ::before{box-sizing:border-box}#Stage * input,#Stage * textarea{-moz-user-select:auto;-webkit-user-select:auto;-o-user-select:auto;-ms-user-select:auto;-webkit-tap-highlight-color:auto}.feature-detects{visibility:hidden;pointer-events:none;position:absolute;width:0;height:100vh;clip:rect(0 0 0 0)}@supports (--css:variables) and (padding:env(safe-area-inset-bottom)){.feature-detects{--safe-area-inset-top:env(safe-area-inset-top);--safe-area-inset-right:env(safe-area-inset-right);--safe-area-inset-bottom:env(safe-area-inset-bottom);--safe-area-inset-left:env(safe-area-inset-left)}}</style>
-    <script>!function(){window._ENV_='production';window._CMS_="%CMS%";window._UNSUPPORTED_PAGE_="unsupported.html";try{eval("let obj = {}; obj?.prop")}catch(e){window.location.replace(window._UNSUPPORTED_PAGE_);return}window._CACHE_="1780406240914",window.UIL_STATIC_PATH="assets/data/uil.1780406240914.json";var p,s="assets/js/app."+window._CACHE_+".js",h=document.head,e=document.createElement("link");e.href=s,e.rel="preload",e.as="script",h.appendChild(e),(e=document.createElement("script")).src=s,e.async=!0,h.appendChild(e)}();</script>
+    <script>!function(){window._ENV_='production';window._CMS_="%CMS%";window._UNSUPPORTED_PAGE_="unsupported.html";try{eval("let obj = {}; obj?.prop")}catch(e){window.location.replace(window._UNSUPPORTED_PAGE_);return}window._CACHE_="1780406240914",window.UIL_STATIC_PATH=window.innerWidth<768?"assets/data/uil-mobile.1780406240914.json":"assets/data/uil.1780406240914.json";var p,s="assets/js/app."+window._CACHE_+".js",h=document.head,e=document.createElement("link");e.href=s,e.rel="preload",e.as="script",h.appendChild(e),(e=document.createElement("script")).src=s,e.async=!0,h.appendChild(e)}();</script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J7TMDT4F8N"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -153,12 +153,10 @@
       #nv-contact .nv-panel{padding:26px 20px 20px;}
       #nv-contact .nv-row{flex-wrap:wrap;gap:8px;}
       #nv-contact h3{font-size:16px;}
-      /* musikspelaren: liten, uppe till höger bredvid loggan */
-      #Stage div.wrapper:has(.ticker){
-        position:fixed !important;
-        top:6px !important; right:6px !important; left:auto !important; bottom:auto !important;
-        transform:scale(0.58) !important; transform-origin:top right !important;
-      }
+    }
+    /* mobil (<768): musikspelaren helt borta */
+    @media (max-width:767px){
+      #Stage div.wrapper:has(.ticker){display:none !important;}
     }
     /* mobil-läget (<768): ingen cookie-banner */
     @media (max-width:767px){
@@ -171,10 +169,13 @@
     <div id="novage-hero">
         <p class="nv-kicker">AI-Powered. Future-Ready.</p>
         <h1>AI som gör jobbet.</h1>
-        <p>Vi bygger AI-system som gör riktigt arbete: agenter, automatisering och assistenter — på vår egen AI-infrastruktur i Europa.</p>
-        <a class="nv-cta" href="mailto:jonas@novageai.se">Boka ett samtal &rarr;</a>
+        <p style="margin-bottom:0;">Vi bygger AI-system som gör riktigt arbete: agenter, automatisering och assistenter — på vår egen AI-infrastruktur i Europa.</p>
     </div>
     <div id="nv-kontakt-hotspot" title="Kontakt"></div>
+    <img id="nv-detail-logo" src="assets/novage/logo.png" alt=""
+         style="position:fixed;left:50%;top:44%;transform:translate(-50%,-50%);width:min(52vw,600px);
+                z-index:400;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .9s ease;
+                filter:drop-shadow(0 0 16px rgba(120,235,240,0.5)) drop-shadow(0 0 40px rgba(101,88,255,0.55));">
     <div id="nv-contact" role="dialog" aria-modal="true">
         <div class="nv-panel">
             <button class="nv-close" aria-label="St&auml;ng">[ X ]</button>
@@ -262,7 +263,8 @@
       function openContact(e){ if(e){e.preventDefault();e.stopPropagation();} modal.classList.add('open'); }
       function closeContact(){ modal.classList.remove('open'); }
       document.getElementById('nv-kontakt-hotspot').addEventListener('click', openContact);
-      document.querySelector('#novage-hero .nv-cta').addEventListener('click', openContact);
+      var heroCta = document.querySelector('#novage-hero .nv-cta');
+      if (heroCta) heroCta.addEventListener('click', openContact);
       modal.querySelector('.nv-close').addEventListener('click', closeContact);
       modal.addEventListener('click', function(e){ if(e.target === modal) closeContact(); });
       document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeContact(); });
@@ -288,34 +290,31 @@
       // dynamisk placering: hero/sys alltid ovanför footerns faktiska höjd
       var footerEl = document.getElementById('novage-footer');
       function layout(){
-        var b = footerEl.offsetHeight + 22;
+        var b = footerEl.offsetHeight + 8;
         hero.style.bottom = b + 'px';
         sys.style.bottom = b + 'px';
       }
       window.addEventListener('resize', layout);
       layout(); setTimeout(layout, 300); setTimeout(layout, 1500);
-      var scrollV = 0, shown = 1, FADE = 380, forceHidden = false;
-      function bump(dy){ scrollV = Math.max(0, Math.min(FADE*1.4, scrollV + dy)); }
-      window.addEventListener('wheel', function(e){ bump(e.deltaY); }, {passive:true});
-      // touch-scroll (mobil): samma fade som wheel
-      var lastTouchY = null;
-      window.addEventListener('touchstart', function(e){
-        if (e.touches.length) lastTouchY = e.touches[0].clientY;
-      }, {passive:true});
-      window.addEventListener('touchmove', function(e){
-        if (!e.touches.length) return;
-        var y = e.touches[0].clientY;
-        if (lastTouchY !== null) bump((lastTouchY - y) * 2.2);
-        lastTouchY = y;
-      }, {passive:true});
-      window.addEventListener('touchend', function(){ lastTouchY = null; }, {passive:true});
+      // hero-fade styrs av scenens FAKTISKA scrollposition (.FXScroll) —
+      // aldrig text-på-text oavsett hur man scrollar fram och tillbaka
+      var shown = 1, FADE = 300, forceHidden = false, fxEl = null;
+      function sceneScroll(){
+        if (!fxEl || !fxEl.isConnected) fxEl = document.querySelector('.FXScroll');
+        return fxEl ? fxEl.scrollTop : 0;
+      }
       function checkRoute(){
         var p = (location.pathname + location.hash).toLowerCase();
         forceHidden = /work|contact|project/.test(p);
+        // NOVAGE-loggan syns bara inne i kort-detaljvyn
+        var dl = document.getElementById('nv-detail-logo');
+        var inDetail = /^\/work\/[^\/]+/.test(location.pathname.toLowerCase());
+        dl.style.opacity = inDetail ? '0.9' : '0';
+        dl.style.visibility = inDetail ? 'visible' : 'hidden';
       }
       setInterval(checkRoute, 250);
       (function tick(){
-        var target = forceHidden ? 0 : Math.max(0, 1 - scrollV/FADE);
+        var target = forceHidden ? 0 : Math.max(0, 1 - sceneScroll()/FADE);
         shown += (target - shown) * 0.12;
         hero.style.opacity = shown.toFixed(3);
         hero.style.visibility = shown < 0.02 ? 'hidden' : 'visible';
