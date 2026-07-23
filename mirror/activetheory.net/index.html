@@ -326,6 +326,38 @@
         }
         requestAnimationFrame(tick);
       })();
+      // ---- perf-HUD: öppna med ?fps eller #fps — visar riktiga siffror från enheten ----
+      if (/[?#&]fps/.test(location.search + location.hash)) {
+        var hud = document.createElement('div');
+        hud.style.cssText = 'position:fixed;top:8px;right:8px;z-index:2147483647;background:rgba(0,0,0,0.85);' +
+          'color:#55e0e6;font:10px/1.6 Menlo,monospace;padding:8px 10px;border:1px solid #6558FF;' +
+          'pointer-events:none;white-space:pre;text-align:left;';
+        document.body.appendChild(hud);
+        var frames = 0, gaps = [], lastT = performance.now(), lastUpd = lastT;
+        (function fpsLoop(){
+          var now = performance.now(), gap = now - lastT;
+          lastT = now; frames++; gaps.push(gap);
+          if (now - lastUpd > 500) {
+            gaps.sort(function(a,b){ return a - b; });
+            var fps = Math.round(1000 / (gaps[gaps.length >> 1] || 16.7));
+            var p95 = Math.round(gaps[(gaps.length * 0.95) | 0] || 0);
+            var worst = Math.round(gaps[gaps.length - 1] || 0);
+            var c = document.querySelector('canvas');
+            var gpu = '?', tier = '?', wdpr = '?';
+            try { gpu = Device.graphics.gpu ? Device.graphics.gpu.identifier : 'NONE'; } catch(e){}
+            try { tier = (window.GPU ? (GPU.M_TIER !== undefined ? 'M' + GPU.M_TIER : 'T' + GPU.TIER) : '?'); } catch(e){}
+            try { wdpr = World.DPR; } catch(e){}
+            hud.textContent =
+              'FPS ' + fps + '  p95 ' + p95 + 'ms  max ' + worst + 'ms\n' +
+              'canvas ' + (c ? c.width + 'x' + c.height : 'NONE') + '  dpr ' + window.devicePixelRatio + '/' + wdpr + '\n' +
+              'gpu ' + String(gpu).slice(0, 34) + '\n' +
+              'tier ' + tier + '  vy ' + window.innerWidth + 'x' + window.innerHeight + '\n' +
+              'mem ' + (performance.memory ? Math.round(performance.memory.usedJSHeapSize / 1048576) + 'MB' : 'n/a');
+            gaps.length = 0; lastUpd = now;
+          }
+          requestAnimationFrame(fpsLoop);
+        })();
+      }
     })();
     </script>
     <noscript><p style="background: black; color: white; font-size: 20px; display: inline; font-family: Helvetica, Arial, sans-serif; padding: 10px;">Please enable javascript</p></noscript>

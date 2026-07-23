@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVAGE AI</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#02040a;color:#fff;
+    font-family:Helvetica,Arial,sans-serif;text-transform:uppercase;}
+  .wrap{min-height:100%;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;text-align:center;padding:32px;box-sizing:border-box;}
+  h1{font-size:22px;letter-spacing:0.2em;margin:0 0 14px;color:#9a8cff;}
+  p{max-width:420px;font-size:12px;letter-spacing:0.08em;line-height:1.8;color:rgba(255,255,255,0.72);margin:0 0 18px;}
+  a{color:#55e0e6;text-decoration:none;}
+  .ua{font-size:9px;color:rgba(255,255,255,0.3);word-break:break-all;max-width:90vw;text-transform:none;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>NOVAGE AI</h1>
+  <p>Din webbl&auml;sare klarar tyv&auml;rr inte 3D-upplevelsen p&aring; den h&auml;r sidan.
+     Prova en nyare webbl&auml;sare, eller h&ouml;r av dig direkt:
+     <a href="mailto:jonas@novageai.se">jonas@novageai.se</a></p>
+  <p class="ua" id="ua"></p>
+</div>
+<script>document.getElementById('ua').textContent = navigator.userAgent;</script>
+</body>
+</html>
